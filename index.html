@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nejc | Izdelava spletnih strani za male podjetnike v Mariboru</title>
+<style>
+:root{--bg:#0e0d14;--card:#171522;--line:#2a2640;--text:#ece9f6;--mute:#a7a2bd;--acc:#b9a7f5;--acc2:#8f78e6;--gold:#e2c98f}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:inherit}
+.wrap{max-width:880px;margin:0 auto;padding:0 20px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{padding:22px 0;border-bottom:1px solid var(--line)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.logo{font-weight:700;letter-spacing:.02em}
+.logo span{color:var(--acc)}
+.btn{display:inline-block;padding:13px 24px;border-radius:999px;font-weight:600;text-decoration:none;background:linear-gradient(135deg,var(--acc),var(--acc2));color:#16122a;border:0}
+.btn.ghost{background:none;border:1px solid var(--line);color:var(--text)}
+.hero{padding:72px 0 56px;text-align:center}
+.hero small{color:var(--gold);letter-spacing:.18em;text-transform:uppercase;font-size:12px}
+.hero h1{font-size:clamp(30px,6vw,52px);line-height:1.15;margin:16px 0 18px;font-weight:700}
+.hero p{color:var(--mute);max-width:560px;margin:0 auto 28px}
+.hero .row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+</style>
+<header><div class="wrap"><div class="logo">Nejc<span> / spletne strani</span></div><a class="btn ghost" href="#kontakt">Kontakt</a></div></header>
+<section class="hero"><div class="wrap">
+<small>Maribor</small>
+<h1>Preprosta in pregledna spletna stran za vaše podjetje</h1>
+<p>Izdelujem spletne strani za male podjetnike, ki imajo staro stran ali pa sploh nobene. Najprej dobite brezplačen vzorec. Če vam je všeč, stran izdelam že od 150 €.</p>
+<div class="row"><a class="btn" href="#kontakt">Zahtevajte brezplačen vzorec</a><a class="btn ghost" href="#postopek">Kako poteka</a></div>
+</div></section>
+
+<style>
+section.s{padding:48px 0;border-top:1px solid var(--line)}
+h2{font-size:26px;margin-bottom:8px}
+.lead{color:var(--mute);margin-bottom:28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
+.card h3{font-size:18px;margin-bottom:6px;color:var(--acc)}
+.card p{color:var(--mute);font-size:15.5px}
+</style>
+<section class="s"><div class="wrap">
+<h2>Kaj dobite</h2>
+<p class="lead">Stran je narejena tako, da stranka v nekaj sekundah najde to, kar išče.</p>
+<div class="grid">
+<div class="card"><h3>Prilagojeno telefonu</h3><p>Večina ljudi vas poišče na telefonu, zato je stran narejena najprej zanj.</p></div>
+<div class="card"><h3>Gumb za klic in e-pošto</h3><p>Telefonska številka in naslov sta vedno na vidnem mestu.</p></div>
+<div class="card"><h3>Storitve in cenik</h3><p>Pregleden seznam storitev, cene in delovni čas na enem mestu.</p></div>
+<div class="card"><h3>Lokacija</h3><p>Naslov z zemljevidom, da vas stranke lažje najdejo.</p></div>
+</div>
+</div></section>
+
+<style>
+ol.steps{list-style:none;padding:0;display:grid;gap:14px;counter-reset:s}
+ol.steps li{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 20px 18px 66px;position:relative}
+ol.steps li::before{content:counter(s);position:absolute;left:20px;top:16px;width:32px;height:32px;border-radius:50%;background:linear-gradient(135deg,var(--acc),var(--acc2));color:#16122a;font-weight:700;display:grid;place-items:center}
+ol.steps b{display:block}
+ol.steps span{color:var(--mute);font-size:15.5px}
+</style>
+<section class="s" id="postopek"><div class="wrap">
+<h2>Kako poteka</h2>
+<p class="lead">Brez obveznosti, dokler vam vzorec ni všeč.</p>
+<ol class="steps">
+<li><b>Pišete mi</b><span>Na e-pošto ali v sporočilo. Povejte mi, za katero podjetje gre.</span></li>
+<li><b>Dobite brezplačen vzorec</b><span>Pripravim osnutek nove strani, ki si ga ogledate na telefonu in računalniku.</span></li>
+<li><b>Uskladiva vsebino</b><span>Vi potrdite besedila, cene, delovni čas in fotografije.</span></li>
+<li><b>Stran je objavljena</b><span>Ko je vse potrjeno, stran izdelam do konca in jo objavim.</span></li>
+</ol>
+</div></section>
+
+<style>
+.tiers{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+.tier{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:26px;display:flex;flex-direction:column}
+.tier.hot{border-color:var(--acc2);box-shadow:0 0 0 1px var(--acc2) inset}
+.tier h3{font-size:18px;color:var(--acc)}
+.tier .n{font-size:44px;font-weight:700;color:var(--gold);line-height:1.1;margin:10px 0 2px}
+.tier .n small{font-size:16px;color:var(--mute);font-weight:400}
+.tier .n.alt{font-size:30px;padding:9px 0 3px}
+.tier .n small{white-space:nowrap}
+.tier .sub{color:var(--mute);font-size:14.5px;margin-bottom:14px}
+.tier ul{padding-left:20px;color:var(--mute);font-size:15.5px}
+.tier li{margin:4px 0}
+.extras{margin-top:20px;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px}
+.extras h3{font-size:18px;margin-bottom:12px}
+.extras ul{list-style:none;padding:0;display:grid;gap:10px}
+.extras li{display:flex;justify-content:space-between;gap:14px;border-bottom:1px solid var(--line);padding-bottom:10px;color:var(--mute);font-size:15.5px}
+.extras li b{color:var(--text);white-space:nowrap}
+.note{color:var(--mute);font-size:14.5px;margin-top:14px}
+</style>
+<section class="s"><div class="wrap">
+<h2>Cena</h2>
+<p class="lead">Cena je odvisna od obsega strani. Vnaprej jo vedno veste, brez presenečenj.</p>
+<div class="tiers">
+<div class="tier"><h3>Osnovna</h3><div class="n">od 150 €<small> enkratno</small></div><div class="sub">Za podjetja, ki potrebujejo jasno in preprosto stran.</div>
+<ul><li>Do 5 podstrani (domov, storitve, cenik, o nas, kontakt)</li><li>Prilagoditev telefonu in računalniku</li><li>Gumb za klic in e-pošto, zemljevid</li></ul></div>
+<div class="tier hot"><h3>Razširjena</h3><div class="n">od 250 €<small> enkratno</small></div><div class="sub">Za podjetja, ki želijo pokazati več.</div>
+<ul><li>Vse iz osnovne</li><li>Do 10 podstrani</li><li>Galerija fotografij ali primerov dela</li><li>Angleška različica strani</li></ul></div>
+<div class="tier"><h3>Po meri</h3><div class="n alt">po dogovoru</div><div class="sub">Če imate posebne želje, ki jih tu ni.</div>
+<ul><li>Povejte mi, kaj potrebujete</li><li>Cenovno ponudbo dobite pisno, preden se kaj dogovoriva</li></ul></div>
+</div>
+<div class="extras"><h3>Dodatki</h3>
+<ul>
+<li><span>Dodatna podstran</span><b>od 20 €</b></li>
+<li><span>Galerija fotografij</span><b>od 30 €</b></li>
+<li><span>Angleška različica</span><b>od 50 €</b></li>
+<li><span>Spremembe in popravki po objavi</span><b>po dogovoru</b></li>
+</ul></div>
+<p class="note">Vzorec je vedno brezplačen. Domena in gostovanje se uredita posebej, povem vam, kaj je potrebno.</p>
+</div></section>
+
+<style>
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:600}
+details p{color:var(--mute);margin-top:10px;font-size:15.5px}
+</style>
+<section class="s"><div class="wrap">
+<h2>Pogosta vprašanja</h2>
+<p class="lead">&nbsp;</p>
+<details><summary>Kaj, če mi vzorec ni všeč?</summary><p>Potem se ni treba nič dogovoriti in ničesar ne plačate.</p></details>
+<details><summary>Ali lahko ostane moj sedanji videz in logotip?</summary><p>Da. Barve, logotip in besedila uskladiva, da stran ustreza vašemu podjetju.</p></details>
+<details><summary>Kdo pripravi besedila in fotografije?</summary><p>Besedila pripravim na podlagi tistega, kar mi poveste. Vaše fotografije dodam, ko mi jih pošljete. Do takrat so v vzorcu označena mesta za slike.</p></details>
+<details><summary>Kako komuniciramo?</summary><p>Pisno, po e-pošti ali v sporočilih. Tako je vse zapisano in lahko odgovorite takrat, ko vam ustreza.</p></details>
+</div></section>
+
+<style>
+.contact{text-align:center;padding:64px 0 72px}
+.contact .mail{font-size:clamp(20px,4.5vw,28px);font-weight:700;color:var(--acc);word-break:break-all;margin:18px 0 22px;display:block}
+footer{border-top:1px solid var(--line);padding:22px 0;color:var(--mute);font-size:14px;text-align:center}
+</style>
+<section class="s contact" id="kontakt"><div class="wrap">
+<h2>Pišite mi</h2>
+<p class="lead" style="margin-bottom:0">Povejte mi ime podjetja in odgovoril vam bom z vzorcem.</p>
+<a class="mail" href="mailto:nejc.webdev@gmail.com">nejc.webdev@gmail.com</a>
+<a class="btn" href="mailto:nejc.webdev@gmail.com?subject=Zanima%20me%20vzorec%20spletne%20strani">Pošlji e-pošto</a>
+</div></section>
+<footer><div class="wrap">Nejc · izdelava spletnih strani · Maribor</div></footer>
+</body>
+</html>
